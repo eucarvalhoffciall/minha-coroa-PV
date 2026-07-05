@@ -1,0 +1,47 @@
+# Minha Coroa — Site
+
+## Estrutura
+```
+/
+├── index.html          → Landing page
+├── utm.js              → Rastreamento UTM limpo
+├── cadastro/
+│   └── index.html      → Página de cadastro
+├── adicionaFoto/
+│   └── index.html      → Upload de fotos e interesses
+├── curtidas/
+│   └── index.html      → Feed de perfis (swipe)
+└── contatos/
+    └── chat.html       → Chat com áudios e paywall
+```
+
+## Como publicar no GitHub Pages
+
+1. Crie um repositório no GitHub (pode ser privado)
+2. Faça upload de todos os arquivos mantendo a estrutura de pastas
+3. Vá em **Settings → Pages**
+4. Em **Source**, selecione `Deploy from a branch`
+5. Selecione a branch `main` e pasta `/ (root)`
+6. Clique em **Save**
+7. Em alguns minutos o site estará em: `https://seuusuario.github.io/nomedorepositorio`
+
+## Arquivos de imagem necessários (não incluídos)
+Estes arquivos precisam estar na raiz e nas subpastas:
+- `logoCoroa.png` — logo principal
+- `logoNome.png` — logo com nome (usada na topbar do curtidas)
+- `curtidas/fundo.svg` — fundo da página de curtidas
+- `curtidas/coracao.svg` — ícone de curtida
+- `curtidas/x.svg` — ícone de descurtida
+- `curtidas/Vector.png` — coração do popup de match
+- `curtidas/semfto.jpg` — foto padrão de perfil
+- `contatos/fundoConversa.png` — fundo do chat
+- `contatos/flecha.png` — botão voltar
+- `contatos/lupa.png` — ícone busca
+- `contatos/tresPontos.png` — ícone menu
+- `contatos/5.png` — ícone enviar
+- `cadastro/user.png` — ícone usuário
+- `cadastro/email.png` — ícone email
+- `cadastro/pix-svgrepo-com.svg` — ícone pix
+- `cadastro/padlock.png` — ícone cadeado
+
+> As fotos de perfil são carregadas via URL externa (randomuser.me), não precisam de arquivo local.
